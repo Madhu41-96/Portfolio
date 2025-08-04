@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#resume" class="nav-link">Resume</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    GUTHI MADHU
+                </h1>
+                <p class="hero-subtitle">B.Tech Student & Aspiring Full Stack Developer</p>
+                <p class="hero-description">
+                    Passionate B.Tech student with expertise in Python programming, AI, and Data Analytics. Currently learning Full Stack Development and Data Analysis. Seeking opportunities to apply my skills and grow in the technology industry.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3 class="sub-title">My Journey</h3>
+                    <div class="journey-box">
+                        <p>
+                            I'm a passionate B.Tech student currently in my 3rd year, specializing in Computer Science at Malla Reddy University. 
+                            My journey in technology started with curiosity about programming, and it has evolved into a deep interest in Python, AI, and Data Analytics. 
+                            I'm constantly learning new technologies and working on projects to enhance my skills and build a strong foundation for my future career in technology.
+                        </p>
+                    </div>
+                    
+                    <h3 class="sub-title">What I Do</h3>
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fab fa-python"></i>
+                            </div>
+                            <h4>Python Programming</h4>
+                            <p>Expert in Python development with focus on AI and data science</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <h4>Artificial Intelligence</h4>
+                            <p>Building AI applications and machine learning models</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h4>Data Analytics</h4>
+                            <p>Analyzing data and creating insightful visualizations</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <h4>Web Development</h4>
+                            <p>Building responsive websites using modern technologies</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <h4>Continuous Learning</h4>
+                            <p>7+ certifications in Python, AI, and Data Analytics</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <h4>Team Collaboration</h4>
+                            <p>Working effectively in teams and contributing to group projects</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>3</h3>
+                    <p>Certificates</p>
+                </div>
+                <div class="stat-card">
+                    <h3>5+</h3>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="stat-card">
+                    <h3>8.08</h3>
+                    <p>CGPA</p>
+                </div>
+                <div class="stat-card">
+                    <h3>3rd</h3>
+                    <p>Year B.Tech</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <p class="section-description">Mastering the latest technologies to deliver exceptional results</p>
+            
+            <div class="skills-categories">
+                <button class="skill-cat-btn active" data-category="all">All Skills</button>
+                <button class="skill-cat-btn" data-category="frontend">Frontend</button>
+                <button class="skill-cat-btn" data-category="backend">Backend</button>
+                <button class="skill-cat-btn" data-category="databases">Databases</button>
+                <button class="skill-cat-btn" data-category="languages">Languages</button>
+                <button class="skill-cat-btn" data-category="tools">Tools</button>
+                <button class="skill-cat-btn" data-category="others">Others</button>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-item" data-category="languages">
+                    <span class="skill-name">Python Programming</span>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 90%"></div>
+                    </div>
+                </div>
+                <div class="skill-item" data-category="languages">
+                    <span class="skill-name">Java (Basics)</span>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 65%"></div>
+                    </div>
+                </div>
+                <div class="skill-item" data-category="languages">
+                    <span class="skill-name">C++ (Basics)</span>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 70%"></div>
+                    </div>
+                </div>
+                <div class="skill-item" data-category="frontend">
+                    <span class="skill-name">HTML & CSS</span>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 75%"></div>
+                    </div>
+                </div>
+                <div class="skill-item" data-category="frontend">
+                    <span class="skill-name">JavaScript (Basics)</span>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 60%"></div>
+                    </div>
+                </div>
+                <div class="skill-item" data-category="backend">
+                    <span class="skill-name">Node.js (Learning)</span>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 50%"></div>
+                    </div>
+                </div>
+                <div class="skill-item" data-category="backend">
+                    <span class="skill-name">Express.js (Learning)</span>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 45%"></div>
+                    </div>
+                </div>
+                <div class="skill-item" data-category="databases">
+                    <span class="skill-name">MySQL</span>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 70%"></div>
+                    </div>
+                </div>
+                <div class="skill-item" data-category="databases">
+                    <span class="skill-name">SQLite</span>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 75%"></div>
+                    </div>
+                </div>
+                <div class="skill-item" data-category="databases">
+                    <span class="skill-name">MongoDB (Learning)</span>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 40%"></div>
+                    </div>
+                </div>
+                <div class="skill-item" data-category="analytics">
+                    <span class="skill-name">Data Analysis</span>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 80%"></div>
+                    </div>
+                </div>
+                <div class="skill-item" data-category="analytics">
+                    <span class="skill-name">Pandas</span>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 85%"></div>
+                    </div>
+                </div>
+                <div class="skill-item" data-category="analytics">
+                    <span class="skill-name">Matplotlib</span>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 80%"></div>
+                    </div>
+                </div>
+                <div class="skill-item" data-category="analytics">
+                    <span class="skill-name">NumPy</span>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 75%"></div>
+                    </div>
+                </div>
+                <div class="skill-item" data-category="databases">
+                    <span class="skill-name">MS Excel</span>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 85%"></div>
+                    </div>
+                </div>
+                <div class="skill-item" data-category="languages">
+                    <span class="skill-name">Data Structures & Algorithms</span>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 70%"></div>
+                    </div>
+                </div>
+                <div class="skill-item" data-category="languages">
+                    <span class="skill-name">Problem Solving</span>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 80%"></div>
+                    </div>
+                </div>
+                <div class="skill-item" data-category="tools">
+                    <span class="skill-name">Git & GitHub</span>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 70%"></div>
+                    </div>
+                </div>
+                <div class="skill-item" data-category="tools">
+                    <span class="skill-name">Jupyter Notebook</span>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 75%"></div>
+                    </div>
+                </div>
+                <div class="skill-item" data-category="tools">
+                    <span class="skill-name">VS Code</span>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 85%"></div>
+                    </div>
+                </div>
+                <div class="skill-item" data-category="ai">
+                    <span class="skill-name">Artificial Intelligence</span>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 75%"></div>
+                    </div>
+                </div>
+                <div class="skill-item" data-category="ai">
+                    <span class="skill-name">Machine Learning (Basics)</span>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 60%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Goals Section -->
+    <section class="career-goals">
+        <div class="container">
+            <h2 class="section-title">Career Goals</h2>
+            <p class="section-description">My aspirations and target roles in the technology industry</p>
+            
+            <div class="goals-grid">
+                <div class="goal-card">
+                    <div class="goal-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Full Stack Development</h3>
+                    <p>Develop end-to-end web applications using modern technologies and frameworks</p>
+                    <div class="goal-progress">
+                        <span>Learning Progress</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 60%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="goal-card">
+                    <div class="goal-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Data Analytics</h3>
+                    <p>Analyze complex data sets and provide actionable insights for business decisions</p>
+                    <div class="goal-progress">
+                        <span>Learning Progress</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 75%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="goal-card">
+                    <div class="goal-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI & Machine Learning</h3>
+                    <p>Build intelligent systems and predictive models using AI technologies</p>
+                    <div class="goal-progress">
+                        <span>Learning Progress</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 70%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-description">Showcasing my latest work and innovative solutions</p>
+            
+            <div class="project-controls">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search projects...">
+                    <i class="fas fa-search"></i>
+                </div>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="python">Python</button>
+                    <button class="filter-btn" data-filter="web">Web</button>
+                    <button class="filter-btn" data-filter="analytics">Analytics</button>
+                    <button class="filter-btn" data-filter="backend">Backend</button>
+                </div>
+            </div>
+
+            <div class="projects-carousel">
+                <button class="carousel-btn prev">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="projects-grid">
+                                    <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?w=300&h=200&fit=crop&crop=center" alt="Portfolio Website">
+                    </div>
+                    <h3>Personal Portfolio Website</h3>
+                    <p>Responsive portfolio built with HTML, CSS, and JavaScript</p>
+                </div>
+                <div class="project-card" data-category="python">
+                    <div class="project-image">
+                        <img src="https://imgs.search.brave.com/8zxGbTgizdSGQu85WcaQt5zi3Fx8h0PJO-AHf1IKzJ0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jZG4u/cGl4YWJheS5jb20v/cGhvdG8vMjAxNS8x/MS8wMy8wOC81My9j/YWxjdWxhdG9yLTEw/MTk3NDNfNjQwLmpw/Zw" alt="Calculator App">
+                    </div>
+                    <h3>Calculator App (Python/Tkinter)</h3>
+                    <p>GUI-based calculator with basic arithmetic operations</p>
+                </div>
+                <div class="project-card" data-category="python">
+                    <div class="project-image">
+                        <img src="https://imgs.search.brave.com/VM1ypEw6oEczN-oHDODrWIpYUS3_qDxUv4gpVwZhaeU/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NjFQNVVFQlFvaUwu/anBn" alt="Tic Tac Toe">
+                    </div>
+                    <h3>Tic Tac Toe Game (Python)</h3>
+                    <p>Console-based two-player game with Python logic</p>
+                </div>
+                <div class="project-card" data-category="analytics">
+                    <div class="project-image">
+                        <img src="https://imgs.search.brave.com/W5nJ60GuZiIorAi4tbTtSKMDfLndjMA6mNkZ_OJJyyo/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jZG4u/Z3JhZGVzY29wZS5j/b20vYXNzZXRzL3Nw/bGFzaC9zdGVwcy9n/cmFkZV9idWJibGVf/c2hlZXRzLWQ2ZmNm/MjM1OGI4MzgxYzA0/MmU2Y2QzYmVhMzAw/NTdmMTg2NWFhODFj/MmE3ZDliZDY2Yjc2/ZDMxMmQ5NTA4ZGYu/anBn" alt="Grade Analyzer">
+                    </div>
+                    <h3>Student Grade Analyzer (Python)</h3>
+                    <p>Data analysis tool using Pandas & Matplotlib for grade visualization</p>
+                </div>
+                <div class="project-card" data-category="analytics">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=300&h=200&fit=crop&crop=center" alt="Sales Analysis">
+                    </div>
+                    <h3>Sales Data Analysis (Python)</h3>
+                    <p>Analyzing sales data with charts and insights using Pandas</p>
+                </div>
+                <div class="project-card" data-category="analytics">
+                    <div class="project-image">
+                        <img src="https://imgs.search.brave.com/vOl7zPwvn0F8nL0L9lfsTSiRmDnAyqHPVPzQie42QSw/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/ZnJlZS12ZWN0b3Iv/aWxsdXN0cmF0aW9u/LXdlYXRoZXItZm9y/ZWNhc3RfNTM4NzYt/MjA2MjMuanBnP3Nl/bXQ9YWlzX2l0ZW1z/X2Jvb3N0ZWQmdz03/NDA" alt="Weather Analysis">
+                    </div>
+                    <h3>Weather Data Analysis (Python)</h3>
+                    <p>Weather pattern analysis and visualization project</p>
+                </div>
+                </div>
+                <button class="carousel-btn next">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" class="resume">
+        <div class="container">
+            <h2 class="section-title">Resume</h2>
+            <p class="section-description">Download my detailed resume to learn more about my experience and skills</p>
+            
+            <div class="resume-content">
+                <div class="resume-card">
+                    <div class="profile-image">
+                        <img src="./images/profile pic.png" alt="Profile Picture" class="profile-pic">
+                    </div>
+                    <div class="resume-info">
+                        <h3>Guthi Madhu - Resume</h3>
+                        <p>Comprehensive resume with detailed experience, skills, and achievements</p>
+                        <div class="resume-details">
+                            <span><i class="fas fa-calendar"></i> Updated: July 2025</span>
+                            <span><i class="fas fa-file"></i> PDF Format</span>
+                        </div>
+                    </div>
+                    <div class="resume-actions">
+                        <button class="btn btn-primary" onclick="downloadResume()">
+                            <i class="fas fa-download"></i> Download Resume
+                        </button>
+                        <button class="btn btn-outline" onclick="previewResume()">
+                            <i class="fas fa-eye"></i> Preview
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Education Section -->
+    <section class="education">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <p class="section-description">My academic journey and qualifications</p>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Bachelor of Technology</h3>
+                        <p class="institution">Malla Reddy University</p>
+                        <p class="date">2023 - 2027</p>
+                        <p class="description">Currently pursuing Computer Science and Engineering with focus on Python programming, AI, and Data Analytics.</p>
+                        <div class="key-courses">
+                            <h4>Key Courses:</h4>
+                            <ul>
+                                <li>Data Structures & Algorithms (Learning)</li>
+                                <li>Python Programming</li>
+                                <li>HTML & CSS (Learning)</li>
+                                <li>Basics of Data Analysis</li>
+                                <li>MS Excel, SQL (In Progress)</li>
+                            </ul>
+                        </div>
+                        <div class="achievements">
+                            <h4>Achievements:</h4>
+                            <ul>
+                                <li>Current CGPA: 8.20</li>
+                                <li>3 Certifications in Python, AI & Data Analytics</li>
+                                <li>Active participation in coding competitions</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Intermediate Education</h3>
+                        <p class="institution">Shivani Junior College</p>
+                        <p class="date">2021 - 2023</p>
+                        <p class="description">Completed Intermediate with Mathematics and Science stream under TSBIE.</p>
+                        <div class="key-courses">
+                            <h4>Key Subjects:</h4>
+                            <ul>
+                                <li>Mathematics</li>
+                                <li>Physics</li>
+                                <li>Chemistry</li>
+                                <li>Computer Science</li>
+                            </ul>
+                        </div>
+                        <div class="achievements">
+                            <h4>Achievements:</h4>
+                            <ul>
+                                <li>Marks: 949/1000</li>
+                                <li>Excellent performance in Mathematics</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="certifications">
+        <div class="container">
+            <h2 class="section-title">Certifications & Achievements</h2>
+            <p class="section-description">Professional certifications and industry recognition</p>
+            
+                            <div class="cert-categories">
+                    <button class="cert-cat-btn active" data-category="all">All</button>
+                    <button class="cert-cat-btn" data-category="ai">AI/ML</button>
+                    <button class="cert-cat-btn" data-category="programming">Programming</button>
+                    <button class="cert-cat-btn" data-category="analytics">Analytics</button>
+                    <button class="cert-cat-btn" data-category="web">Web</button>
+                    <button class="cert-cat-btn" data-category="others">Others</button>
+                </div>
+
+            <div class="certifications-grid">
+                <div class="cert-card" data-category="ai">
+                    <h3>IBM Certificate (Python/AI)</h3>
+                    <p>Professional certification in Python programming and Artificial Intelligence from IBM.</p>
+                    <div class="cert-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">AI</span>
+                        <span class="tag">IBM</span>
+                    </div>
+                </div>
+                <div class="cert-card" data-category="ai">
+                    <h3>Python AI Certificate</h3>
+                    <p>Comprehensive course on Artificial Intelligence using Python programming.</p>
+                    <div class="cert-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">AI</span>
+                        <span class="tag">Machine Learning</span>
+                    </div>
+                </div>
+                <div class="cert-card" data-category="analytics">
+                    <h3>Data Analytics Certificate – Deloitte</h3>
+                    <p>Professional certification in data analysis and visualization from Deloitte.</p>
+                    <div class="cert-tags">
+                        <span class="tag">Data Analytics</span>
+                        <span class="tag">Deloitte</span>
+                        <span class="tag">Visualization</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Let's Connect</h2>
+                            <p class="section-description">Looking for opportunities to learn, grow, and contribute to exciting projects. Let's connect and discuss how I can be part of your team!</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:madhuguthi2579@gmail.com" class="contact-link">madhuguthi2579@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+918096572394" class="contact-link">+91 8096572394</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Hyderabad, India</span>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="https://linkedin.com/in/guthi-madhu" class="social-link" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/Madhu41-96" class="social-link" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://www.instagram.com/mr_madhu_41?igsh=MWw0ZnFncjU2eW5maw==&utm_source=ig_contact_invite" class="social-link" target="_blank"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 Guthi Madhu. All rights reserved.</p>
+                <div class="footer-social">
+                    <a href="https://linkedin.com/in/guthi-madhu" class="social-link" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/Madhu41-96" class="social-link" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://www.instagram.com/mr_madhu_41?igsh=MWw0ZnFncjU2eW5maw==&utm_source=ig_contact_invite" class="social-link" target="_blank"><i class="fab fa-instagram"></i></a>
+                </div>
+                <div class="footer-nav">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#resume">Resume</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 
